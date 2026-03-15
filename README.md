@@ -42,7 +42,7 @@ keras3::install_keras(backend = "tensorflow")
 Place the script in your working directory and run:
 
 ```r
-source("RScriptGITHUB_with_algorithm_comments_and_ljungbox.R")
+source("RScriptGITHUB.R")
 ```
 
 ## What the script does
